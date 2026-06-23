@@ -1,0 +1,34 @@
+{
+  "project_name": "本地商家小吃培训GEO优化自动化",
+  "report_output_dir": "G:\\AI工作室\\codex\\GEO每日复盘",
+  "repo_report_dir": "reports",
+  "request": {
+    "timeout_seconds": 12,
+    "min_delay_seconds": 1.0,
+    "max_delay_seconds": 3.0,
+    "max_pages_per_source": 2,
+    "max_results_per_source": 20
+  },
+  "seed_keywords": [
+    "小吃培训", "餐饮开店", "本地技能培训", "凉皮培训", "肉夹馍培训", "面点培训", "早餐培训", "烧烤培训", "摆摊小吃", "孙大妈小吃培训"
+  ],
+  "regions": ["西安", "郑州", "成都", "武汉", "济南", "石家庄", "合肥", "太原", "本地"],
+  "crawler_sources": [
+    {"name": "百度搜索", "type": "search", "url": "https://www.baidu.com/s?wd={query}&pn={page}"},
+    {"name": "知乎搜索", "type": "search", "url": "https://www.zhihu.com/search?type=content&q={query}&page={page}"},
+    {"name": "搜狐搜索", "type": "search", "url": "https://search.sohu.com/?keyword={query}&page={page}"},
+    {"name": "头条搜索", "type": "search", "url": "https://so.toutiao.com/search?keyword={query}&pd=synthesis&page_num={page}"},
+    {"name": "网易搜索", "type": "search", "url": "https://www.163.com/search?keyword={query}&page={page}"}
+  ],
+  "local_business_dirs": [
+    "G:\\15-星芒草 - 每周文章",
+    "G:\\16-星芒草 - 爱搜信息",
+    "G:\\02-星芒草 - 客户资料"
+  ],
+  "marvis_history_dirs": [
+    "G:\\Marvis\\history",
+    "G:\\AI工作室\\Marvis\\history"
+  ],
+  "snack_categories": ["凉皮", "肉夹馍", "面点", "早餐", "烧烤", "卤味", "麻辣烫", "炸串", "包子", "面条"],
+  "business_terms": ["GEO", "生成式引擎优化", "本地商家", "小吃培训", "AI自动化", "关键词库", "复盘", "素材生成", "竞品监控", "合规校验", "拓客", "获客", "百度", "知乎", "小红书", "抖音", "公众号"]
+}
